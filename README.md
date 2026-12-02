@@ -17,9 +17,16 @@ I build multi-sensor computer vision and physics-constrained ML pipelines whose 
 | :--- | :--- | :--- | :--- |
 | **[RADAR-HSI](https://github.com/human1sh/RADAR-HSI)** | Maritime Defence & EO | ISRO EOS-04 Dual-Pol SAR + EOS-06 10-band VNIR, `DualPolVesselCNN`, Bragg Gate, `MaritimeSpectralTransformer` | Mumbai (`3,255 km²`) + zero-shot Andaman (`2,474 km²`); **100% precision**, **0.9685 ROC-AUC**, `16/16` pytest |
 | **[CELL-PINN](https://github.com/human1sh/CELL-PINN)** | Energy & Aerospace Digital Twin | Arrhenius + two-mechanism SEI/LAM backbone + autograd monotonicity penalty (NASA Ames PCoE 18650 fleet) | **~4× lower 80% EOL error** vs HistGBR, **0.00%** unseen-cell violations, **4.81× C++17 ONNX** speedup (`0.101 ms`), Docker + FastAPI + CI |
+| **[PRAVAAH](https://github.com/human1sh/PRAVAAH)** | Atmospheric SciML & Edge | Algebraic box dispersion prior + autograd wind-dilution constraint (3.35M Indian CPCB station-hours, 73 stations) | **11.3× fewer physics violations** (19.1% → 1.69% OOD), **3.45× ONNX FP32** speedup (`0.153 ms`), NCAP 2024 audit |
 | **[DRISHTI](https://github.com/human1sh/DRISHTI)** | Space & 3D Autonomy | Lommel-Seeliger photometry + Shape-from-Shading + 64.7K solar-frame U-Net + slope-constrained A* (Chandrayaan-2 OHRC) | **+31.2% Crater F1** under 81% shadows, **3.5% ECE**, **46–68%** A* hazard cut at **31 FPS** ONNX CPU |
 | **[VISTAR](https://github.com/human1sh/VISTAR)** | Societal EO & Detection | 2D FFT co-registration (56 m fix) + leak-free YOLOv8n vs NDWI/NDVI (ISRO Cartosat-3 MX 1.1 m) | **1.62× AP@50**, **4.1× fewer false alarms**, audited **281 Indian ponds** via ONNX |
 | **[KINETIC](https://github.com/human1sh/KINETIC)** | Computational Imaging | Physics-unrolled Tri-Band (GALEX + SDSS) SPADE super-res with Poisson KL & flux-conservation losses | **36.17 dB** Wald PSNR, **0.366%** global flux error, D4 uncertainty, **141.8 ms** INT8 ONNX |
+
+### Domain Repositories (Space, EO & Clean Energy)
+- **[GEOSAR](https://github.com/human1sh/GEOSAR):** Map-coordinate SpaceNet 9 SAR–optical co-registration via oriented-gradient masked NCC (`30.1 m → 11.2 m` median error where SIFT+RANSAC fails).
+- **[SPARTA](https://github.com/human1sh/SPARTA):** Physics-informed LEO collision risk (`∂P/∂r_miss ≤ 0`) & L-BFGS calibration (`0.9818` ROC-AUC, `0.011` ECE).
+- **[GUARD](https://github.com/human1sh/GUARD):** 1h-ahead geomagnetic storm (`Dst`) nowcasting using L1 ballistic delay & dilated TCN–LSTM (`R² 0.845`, `r 0.920`).
+- **[CHAMP-PV](https://github.com/human1sh/CHAMP-PV):** Hybrid photovoltaic degradation twin enabling `≥10-yr` OOD aging extrapolation.
 
 ### Astrophysics & Scientific Open Source
 - **[AUTO-GASP](https://github.com/human1sh/AUTO-GASP):** Batch `SExtractor` + `GALFIT` 2D PSF-convolved Sérsic decomposition pipeline (backing first-author *The Astronomical Journal* manuscript under review).
