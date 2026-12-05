@@ -1,25 +1,16 @@
-# Himanshu Abhay Bhisikar
+# Himanshu Bhisikar
+Physicist & Scientific ML Researcher, working on physics-informed learning, inverse problems and computational imaging. BS-MS Physics (IISER Pune); ex-IIA, IUCAA, IIT Indore. Based in India, open to roles in Scientific ML and Earth Observation.
 
-**Physicist & ML Scientist** · IISER Pune · Ex-IIA Bengaluru, IUCAA Pune, IIT Indore
+Portfolio: https://human1sh.github.io/ | LinkedIn: https://www.linkedin.com/in/human1sh/
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-human1sh.github.io-1a43b0?style=flat-square)](https://human1sh.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-human1sh-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/human1sh/)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-H.A._Bhisikar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=XubJ6pIAAAAJ)
-[![ORCID](https://img.shields.io/badge/ORCID-0000--0001--9477--1057-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-9477-1057)
+## Flagship projects
+| Project | Problem | Key result |
+|---|---|---|
+| [KINETIC](https://github.com/human1sh/KINETIC) | Flux-conserving super-resolution of galaxy imaging | 0.366% flux conservation error |
+| [PRAVAAH](https://github.com/human1sh/PRAVAAH) | Air-quality modelling across 4.18M CPCB station-hours | 6.3x fewer physical violations, 0.118 ms ONNX |
+| [CELL-PINN](https://github.com/human1sh/CELL-PINN) | Battery state-of-health digital twin | 4.81x faster C++17 ONNX inference |
+| [RADAR-HSI](https://github.com/human1sh/RADAR-HSI) | Maritime awareness from SAR + optical fusion | +25.5% R2 under clouds |
+| [DRISHTI](https://github.com/human1sh/DRISHTI) | Lunar South Pole hazard mapping | 31 FPS on CPU, 3.5% ECE |
+| [VISTAR](https://github.com/human1sh/VISTAR) | Water-asset audit from Cartosat-3 imagery | Fixes 56 m drift, 10 ms CPU detection |
 
-Trained as a physicist, researching and building Scientific ML and Computational Imaging systems. Astrophysics taught me how to extract rigorous truth from noisy measurements; scientific computing and C++17/ONNX systems let me deploy it reliably across **Earth observation, physics-constrained surrogates, 3D perception, and inverse problems**.
-
-## Flagship Systems (Real Data · Leak-Free Splits · C++17/ONNX)
-
-| Project | Domain | Key Results | Case Study |
-| :--- | :--- | :--- | :--- |
-| **[PRAVAAH](https://github.com/human1sh/PRAVAAH)** | Atmospheric SciML | Wind-dilution PINN on **4.18M** CPCB station-hours (2019–2025); **R² = 0.611**, **6.3×** fewer OOD violations, `0.118 ms` ONNX FP32 | [Read →](https://human1sh.github.io/projects/pravaah/) |
-| **[CELL-PINN](https://github.com/human1sh/CELL-PINN)** | Energy Digital Twin | Arrhenius + autograd monotonicity PINN (NASA Ames); **~4×** lower EOL error, **4.81×** C++17 ONNX speedup (`0.101 ms`) | [Read →](https://human1sh.github.io/projects/cell-pinn/) |
-| **[RADAR-HSI](https://github.com/human1sh/RADAR-HSI)** | Maritime EO / SAR | ISRO EOS-04 Dual-Pol SAR + EOS-06 OCM-3 fusion; **100%** precision, **0.9685** ROC-AUC, zero-shot Andaman | [Read →](https://human1sh.github.io/projects/radar-hsi/) |
-| **[DRISHTI](https://github.com/human1sh/DRISHTI)** | Lunar 3D Autonomy | Chandrayaan-2 OHRC SfS + solar-frame U-Net + A*; **+31.2%** Crater F1, **3.5%** ECE, **31 FPS** ONNX CPU | [Read →](https://human1sh.github.io/projects/drishti/) |
-| **[VISTAR](https://github.com/human1sh/VISTAR)** | Geospatial CV | Cartosat-3 MX 2D FFT registration (56 m fix) + YOLOv8n; **1.62×** AP@50, **4.1×** fewer false alarms (281 ponds) | [Read →](https://human1sh.github.io/projects/vistar/) |
-| **[KINETIC](https://github.com/human1sh/KINETIC)** | Computational Imaging | Tri-band PSF deconvolution with Poisson KL + flux conservation; **36.17 dB** PSNR, **0.366%** flux error | [Read →](https://human1sh.github.io/projects/kinetic/) |
-
-**More Published & Domain Code:** [AUTO-GASP](https://github.com/human1sh/AUTO-GASP) (*AJ* under review) · [create_UVIT_PSF](https://github.com/human1sh/create_UVIT_PSF) (AstroSat/UVIT) · [Gray-Immunity-model](https://github.com/human1sh/Gray-Immunity-model) (*J. Biosci.* 2024)
-
-**Stack:** Python, C++17, PyTorch, JAX, ONNX Runtime (FP32/INT8), GDAL/Rasterio, Docker, FastAPI, pytest CI · **Technical Notes (11 Modules · 3 Tracks):** [human1sh.github.io/notes](https://human1sh.github.io/notes/)
+Stack: PyTorch, JAX, ONNX Runtime (C++17), FastAPI, Docker.
