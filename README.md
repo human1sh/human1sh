@@ -16,7 +16,7 @@ I formulate sensing problems from the physics, test them without spatial or temp
 
 | Project | Problem | Key Evidence | Provenance |
 |---|---|---|---|
-| [**VISTAR** ★](https://human1sh.github.io/projects/vistar/?ref=github) | Pretrained `DOFA + LoRA` adaptation on sovereign ISRO imagery + Cartosat-3 RPC QA | 5-city LOCO (`1,053` chips, `≥135.1 km` gap); zero-shot `5 m LISS-4` (frozen-probe mIoU `0.3947`, ECE `0.0764`); `100%` cloud blackout (`0.344–0.358` IoU); `56 m` RPC fix (`AP@50 0.106 → 0.383`) | Real ISRO EO + CI (`41/41`) |
+| [**VISTAR** ★](https://human1sh.github.io/projects/vistar/?ref=github) | VHR sensor physics, non-integer `PAN↔MX` alignment & unrolled Bayesian pansharpening (`Cartosat-2E/3`) | MTF/ringing, Wiener TDI destripe (`1.53× → 1.11×`, `0.0000%` drift), `2.67:1/3.93:1` boresight; C2E `ERGAS 7.755` / `Q2n 0.917`; `0.024%` 0-shot C3 drift (`GLP Q2n 0.825`); `~1,508 ha` Kurnool PV audit; `177 KB` ONNX (`21.3 ms`) | Real ISRO EO + CI (`14/14`) |
 | [**SHVAAS**](https://human1sh.github.io/projects/shvaas/?ref=github) | Live NASA–ISRO NISAR L-band InSAR vs. MintPy 1.6.4 & coherence change | `<25 MB` HTTP Range vs. `55+ GB`; `−39.3%` RMS Langtang, `+7.9%` Joshimath, `+6.9%` Delhi; `UNR/NGL` GNSS audit; `LISS-4` cueing (`91.0%` saved); C++17 Kalman `34.2×–149.3×` | Real NISAR · GNSS Audit |
 
 ## 02 · Radar, Spectral & Maritime Intelligence
